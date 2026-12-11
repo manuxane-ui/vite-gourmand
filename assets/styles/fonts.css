@@ -1,0 +1,10 @@
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('../fonts/PlayfairDisplay-VariableFont_wght.ttf');
+    font-weight: 400 900;
+}
+
+@font-face {
+    font-family: 'Montserra';
+    src: url('../fonts/Montserrat-VariableFont_wght.ttf');
+}

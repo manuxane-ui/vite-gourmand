@@ -1,3 +1,22 @@
+/* * Importation des polices du design system */
+@import url('fonts.css');
+
+/* * Importation du style du header */
+@import url('header.css');
+
+/* * Couleurs du Design System */
+:root {
+    --vert-foret: #526B55;
+}
+
+/* * Style général du site */
 body {
-    background-color: skyblue;
+    background-color: white;
+    margin: 0;
+    font-family: 'Montserrat';
+}
+
+/* * Polices réservées aux titres */
+h1, h2, h3 {
+    font-family: 'Playfair Display';
 }

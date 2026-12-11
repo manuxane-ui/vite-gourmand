@@ -1,0 +1,30 @@
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: var(--vert-foret);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.nom-site {
+    font-family: 'Playfair Display';
+    color: var(--vert-foret);
+}
+
+.header-actions {
+    display: flex;
+    gap: 20px
+}
