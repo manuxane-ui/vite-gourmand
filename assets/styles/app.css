@@ -4,19 +4,29 @@
 /* * Importation du style du header */
 @import url('header.css');
 
+/* * Importation du style du footer */
+@import url('footer.css');
+
+/** Importation du style de home */
+@import url('home.css');
+
+@import './home/categories.css';
+
 /* * Couleurs du Design System */
 :root {
     --vert-foret: #526B55;
+    --blanc: #FFFFFF;
+    --terracotta: #B34D32;
 }
 
 /* * Style général du site */
 body {
     background-color: white;
     margin: 0;
-    font-family: 'Montserrat';
+    font-family: 'Montserrat', sans-serif;
 }
 
-/* * Polices réservées aux titres */
-h1, h2, h3 {
-    font-family: 'Playfair Display';
+/* * Polices réservées au titre principal */
+h1 {
+    font-family: 'Playfair Display', serif;
 }

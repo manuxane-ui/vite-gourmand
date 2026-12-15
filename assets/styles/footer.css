@@ -1,0 +1,32 @@
+.footer-content {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+footer {
+    background-color: var(--vert-foret);
+    color: var(--blanc);
+    padding: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+    margin-top: 30px;
+}
+
+footer a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.footer-copyright {
+    margin-top: 15px;
+    margin-bottom: 0px;
+}
+
+footer h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}

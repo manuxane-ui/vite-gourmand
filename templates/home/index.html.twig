@@ -5,5 +5,91 @@
 {% endblock %}
 
 {% block body %}
-    <h1>Bienvenue chez Vite & Gourmand</h1>
+
+    {# Création du slider photos #}
+    <div class="slider carousel slide" data-bs-ride="carousel">
+
+        <div class="slider-texte">
+            <h1>Bienvenue chez Vite & Gourmand</h1>
+            <p>Le Plaisir de Partager</p>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img class="slider-image" src="{{ asset('images/slider-01.jpg') }}" alt="Photos d'exemple">
+            </div>
+            
+            <div class="carousel-item">
+                <img class="slider-image" src="{{ asset('images/slider-02.jpg') }}" alt="Photos d'exemple">
+            </div>
+
+            <div class="carousel-item">
+                <img class="slider-image" src="{{ asset('images/slider-03.jpg') }}" alt="Photos d'exemple">
+            </div>
+         </div>
+    </div>
+
+    <p class="presentation">
+        Chez Vite & Gourmand, notre équipe passionnée met tout son savoir-faire au service de vos événements.<br/>
+        Nous préparons des menus généreux avec des produits de qualité, pour faire de chaque occasion un moment de partage et de gourmandise.
+    </p>
+
+    <h2 class="avis-clients">Ils nous ont fait confiance</h2>
+    
+    {# Création du slider avis #}
+    <div class="carousel slide carousel-avis" id="carouselAvis">
+
+        {# Création des 3 points #} 
+        <div class="carousel-indicators">
+            {% for i in 1..3 %}
+                <button type="button" data-bs-target="#carouselAvis"
+                    data-bs-slide-to="{{ loop.index0 }}" 
+                    aria-label="Avis {{ loop.index }}"
+                    class="{% if loop.first %}active{% endif %}"
+                    {% if loop.first %}aria-current="true"{% endif %}>
+                </button>
+            {% endfor %} 
+         </div>
+
+        <div class="carousel-inner">
+
+            {# Configuration des 5 étoiles #}
+            <div class="avis-etoiles">
+                {% for i in 1..5 %}
+                    <i class="bi bi-star-fill" aria-hidden="true"></i>
+                {% endfor %}
+            </div>
+
+            {# Accessiblité pour mal voyants#}
+            <span class="visually-hidden">5 étoiles sur 5</span>
+
+            {# Slider avis #}
+            <div class="avis">
+                {% set avis = ['Super bon', 'Traiteur au top', 'Délicieux'] %}
+                    {% for commentaire in avis %}
+                    <div class="carousel-item {% if loop.first %}active{% endif %}">
+                        <p>{{ commentaire }}</p>
+                    </div>
+                    {% endfor %}
+            </div>
+        </div>
+
+    {# Création des flèches pour les avis #}
+        <button class="carousel-control-prev" data-bs-target="#carouselAvis" data-bs-slide="prev">
+            <i class="bi bi-chevron-double-left" aria-hidden="true"></i>
+            <span class="visually-hidden">Avis précédent</span>
+        </button>
+
+        <button class="carousel-control-next" data-bs-target="#carouselAvis" data-bs-slide="next">
+            <i class="bi bi-chevron-double-right" aria-hidden="true"></i>
+            <span class="visually-hidden">Avis suivant</span>
+         </button>
+                
+    </div>
+
+    <h2 class="menus">A chaque occasion son menu</h2>
+    
 {% endblock %}
+
+

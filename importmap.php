@@ -35,4 +35,8 @@ return [
         'version' => '5.3.9',
         'type' => 'css',
     ],
+    'bootstrap-icons/font/bootstrap-icons.css' => [
+        'version' => '1.13.2',
+        'type' => 'css',
+    ],
 ];

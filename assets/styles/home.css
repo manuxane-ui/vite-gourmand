@@ -1,0 +1,103 @@
+.slider-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.slider {
+    position: relative;
+}
+
+.slider-texte {
+    color: var(--blanc);
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+}
+
+.slider-texte p {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+}
+
+
+.presentation {
+    color: var(--vert-foret);
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 700;
+
+}
+
+.avis-clients {
+    color: var(--vert-foret);
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.slider-avis {
+    text-align: center;
+}
+
+.carousel-inner {
+    text-align: center;
+}
+
+.avis-etoiles {
+    color: var(--terracotta);
+}
+
+/* Cadre avis */
+.carousel-avis {
+    border: 1px solid #B34D32;
+    border-radius: 12px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Design flèches */
+.carousel-control-prev,
+.carousel-control-next {
+    color: var(--terracotta);
+    font-size: 30px;
+}
+
+/* Flèche survol et focus */
+.carousel-control-prev:hover,
+.carousel-control-next:hover,
+.carousel-control-prev:focus,
+.carousel-control-next:focus {
+    color: var(--terracotta);
+}
+
+/* Apparence des points */
+.carousel-indicators [data-bs-target] { 
+    background-color: transparent;
+    border: 1px solid var(--vert-foret);
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+}
+
+.carousel-indicators {
+    bottom: -40px;
+}
+
+.carousel-indicators .active {
+    background-color: var(--vert-foret);
+}
+
+.menus {
+    text-align: center;
+    color: var(--vert-foret);
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: 40px;
+}
