@@ -1,0 +1,33 @@
+/* Propriétés communes aux deux boutons */
+.btn-filtres,
+.btn-submit {
+    background-color: var(--vert-foret);
+    border-radius: 5px;
+    color: var(--blanc);
+    padding: 12px 20px;
+    border: none;
+}
+
+/* Bouton d'ouverture de la modale */
+.btn-filtres {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 30px;
+}
+
+.btn-reset {
+    background-color: var(--blanc);
+    border-radius: 5px;
+    color: var(--vert-foret);
+    padding: 12px 20px;
+    border: none;
+}
+
+#filtresMenus {
+    --bs-heading-color: var(--vert-foret);
+    --bs-border-color: var(--vert-foret);
+}

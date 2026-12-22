@@ -1,0 +1,13 @@
+.titre-menus {
+    color: var(--vert-foret);
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+.liste-menus {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}

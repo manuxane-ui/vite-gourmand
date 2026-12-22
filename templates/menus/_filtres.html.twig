@@ -1,0 +1,126 @@
+{# Bouton d'ouverture de la fenêtre modale des filtres
+   data-bs-toggle : indique à Bootstrap d'ouvrir une modale
+   data-bs-target : cible la modale ayant l'identifiant filtresMenus
+#}
+<button
+    type="button"
+    class="btn-filtres"
+    data-bs-toggle="modal"
+    data-bs-target="#filtresMenus"
+>
+    {# Ouverture du formulaire de filtres #}
+    <i class="bi bi-sliders" aria-hidden="true"></i>
+    Filtrer les menus
+    <i class="bi bi-chevron-down" aria-hidden="true"></i>
+</button>
+
+{# Structure de la fenêtre modale Bootstrap #}
+<div
+    class="modal fade"
+    id="filtresMenus"
+    tabindex="-1"
+    aria-labelledby="titreFiltres"
+    aria-hidden="true"
+>
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            {# En-tête de la modale avec son titre et son bouton de fermeture #}
+            <div class="modal-header">
+                <h2 class="modal-title" id="titreFiltres">Filtrer les menus</h2>
+
+                <button
+                    type="button"
+                    class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Fermer"
+                >
+                </button>
+            </div>
+
+            {# Corps de la modale contenant le formulaire de filtres #}
+            <form class="filtres-menus">
+                <div class="modal-body">
+                
+                    {# Champ de saisie du prix minimum #}
+                    <div class="mb-3">
+                        <label for="prixMin" class="form-label">Prix minimum (€)</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="prixMin"
+                            name="prixMin"
+                            min="0"
+                            value="0"
+                        >
+                    </div>
+
+                    {# Champ de saisie du prix maximum #}
+                    <div class="mb-3">
+                        <label for="prixMax" class="form-label">Prix maximum (€)</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="prixMax"
+                            name="prixMax"
+                            min="0"
+                            placeholder="Sans limite"
+                        >
+                    </div>
+
+                    {# Message d'erreur pour la validation des prix #}
+                    <div id="erreurPrix"
+                        class="alert alert-danger d-none"
+                        role="alert">
+                    </div>
+                    {# Liste déroulante des thèmes #}
+                    <div class="mb-3">
+                        <label for="theme" class="form-label">Thème</label>
+                        <select class="form-select" id="theme" name="theme">
+                            <option value="">Tous les thèmes</option>
+                            <option value="noel">Noël</option>
+                            <option value="paques">Pâques</option>
+                            <option value="evenement">Evènement</option>
+                            <option value="classique">Classique</option>
+                        </select>
+                    </div>
+
+                    {# Liste déroulante des régimes alimentaires #}
+                    <div class="mb-3">
+                        <label for="regime" class="form-label">Régime alimentaire</label>
+                        <select class="form-select" id="regime" name="regime">
+                            <option value="">Tous les régimes</option>
+                            <option value="normal">Normal</option>
+                            <option value="vegetarien">Végétarien</option>
+                        </select>
+                    </div>
+
+                    {# Champs de saisie de nombre de personnes #}
+                    <div class="mb-3">
+                        <label for="num-min" class="form-label">Nombre de personnes</label>
+                        <input
+                            type="number"
+                            class="form-control"
+                            id="num-min"
+                            name="num-min"
+                            min="1"
+                            step="1"
+                        >
+                    </div>
+                </div>
+
+                    {# Boutons du footer #}
+                    <div class="modal-footer">
+                        <button type="reset" class="btn-reset">
+                            Réinitialiser
+                        </button>
+
+                        <button type="submit" class="btn-submit">
+                            Appliquer les filtres
+                        </button>
+                    </div>
+            </form>
+
+        </div>
+    </div>
+</div>

@@ -12,5 +12,8 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 // Chargement des styles personalisés de Vite & Gourmand
 import './styles/app.css';
 
+// Chargement des filtres
+import './filtres.js';
+
 console.log('This log comes from assets/app.js - welcome to AssetMapper! 🎉');
 

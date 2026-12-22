@@ -1,0 +1,57 @@
+.menus {
+    text-align: center;
+    color: var(--vert-foret);
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: 40px;
+}
+
+/* Organisation des  4 boutons */
+.categories-menus {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.categories-menus a {
+
+    height: 150px;
+    width: 300px;
+    padding: 20px;
+    gap: 15px;
+
+    /* Organisation du contenu */
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    /* Apparence du bouton */
+    background-color: var(--blanc);
+    border: 1px solid var(--terracotta);
+    border-radius: 5px;
+
+   /* Style du texte */ 
+    color: var(--vert-foret);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.categories-menus i {
+    font-size: 52px;
+    line-height: 1;
+}
+
+/* survol des boutons */
+.categories-menus a:hover,
+.categories-menus a:focus-visible {
+    background-color: #F0F4EF;
+}
+
+.categories-menus img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}

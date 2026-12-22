@@ -1,0 +1,46 @@
+/* * Apparence générale de la carte */
+.card {
+    border: 1px solid var(--terracotta);
+    border-radius: 12px;
+    background-color: var(--blanc);
+    width: 350px;
+}
+
+/* * Organisation verticale du contenu de la carte */
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* * Mise en forme du titre du menu */
+.card-title {
+    color: var(--vert-foret);
+    font-weight: bold;
+    font-family: 'Playfair Display', serif;
+}
+
+/* * Couleur des descriptions et des informations du menu */
+.card-text {
+    color: var(--vert-foret);
+}
+
+/* * Apparence et positionnement du bouton En savoir plus */
+.card .btn {
+    background-color: var(--terracotta);
+    border-radius: 5px;
+    color: var(--blanc);
+    display: block;
+    width: fit-content;
+    /* Centrage horizontal du bouton */
+    margin-left: auto;
+    margin-right: auto;
+     /* Alignement du bouton en bas de la carte */
+    margin-top: auto;
+}
+
+/* * Dimensions et ajustement de l'image du menu */
+.card img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}

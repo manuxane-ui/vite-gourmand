@@ -1,0 +1,19 @@
+<div class="card">
+    <img src="{{ asset(photo) }}" alt="{{ titre }}">
+
+    {# Création de la carte des menus #}
+    <div class="card-body">
+        <h2 class="card-title">{{ titre }}</h2>
+
+        <p class="card-text">{{ description }}</p>
+        
+        <p class="card-text">
+            A partir de {{ prix }} €/personne<br>
+            Minimum {{ minimum }} personnes
+        </p>
+
+        <a href="#" class="btn">En savoir plus</a>
+
+    </div>
+</div>
+

@@ -5,5 +5,44 @@
 {% endblock %}
 
 {% block body %}
-    <h1>Nos Menus</h1>
+   <h1 class="titre-menus">Nos Menus de Noël</h1>
+
+{% include 'menus/_filtres.html.twig' %}
+
+   {% set menus = [
+        {
+            titre: 'Menu traditionnel',
+            description: '« Retrouvez toute la magie de Noël à travers un menu généreux et raffiné, composé de recettes traditionnelles et de saveurs authentiques. »',
+            prix: 60,
+            minimum: 10,
+            photo: 'images/menu-noel-trad.jpeg'
+        },
+        {
+            titre: 'Menu végétarien',
+            description: '« Un délicieux assortiment de légumes de saison, de préparations gourmandes et de saveurs végétariennes à partager pour un moment convivial. »',
+            prix: 35,
+            minimum: 5,
+            photo: 'images/menu-noel-trad.jpeg'
+        },
+        {
+            titre: 'Menu classique',
+            description: '« Un généreux assortiment de charcuteries, de fromages et de gourmandises salées, idéal pour partager un moment chaleureux et convivial en famille ou entre amis. »',
+            prix: 50,
+            minimum: 10,
+            photo: 'images/menu-noel-trad.jpeg'
+        }
+    ] %}
+
+    <div class="liste-menus">
+    {% for menu in menus %}
+        {% include 'menus/_card.html.twig' with {
+            titre: menu.titre,
+            description: menu.description,
+            prix: menu.prix,
+            minimum: menu.minimum,
+            photo: menu.photo
+        } %}
+    {% endfor %}
+    </div>
+
 {% endblock %}

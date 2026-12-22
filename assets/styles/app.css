@@ -7,16 +7,25 @@
 /* * Importation du style du footer */
 @import url('footer.css');
 
-/** Importation du style de home */
-@import url('home.css');
+/* * Importation du style de home */
+@import url('home/home.css');
 
-@import './home/categories.css';
+/* * Importation du style des catégories de menus */
+@import url('home/categories.css');
+
+/* * Importation de la page des menus */
+@import url('menus/menus.css');
+@import url('menus/carte-menus.css');
+
+/* * Importation du bouton filtres */
+@import url('menus/filtres.css');
 
 /* * Couleurs du Design System */
 :root {
     --vert-foret: #526B55;
     --blanc: #FFFFFF;
     --terracotta: #B34D32;
+    --vert-pale: #F0F4EF;
 }
 
 /* * Style général du site */
